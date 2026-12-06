@@ -16,10 +16,8 @@ import java.util.Optional;
 
 @ExtendWith(MockitoExtension.class)
 class ItemServiceTest {
-    @Mock
-    private ItemRepository itemRepository;
+    @Mock private ItemRepository itemRepository;
     @Mock private ItemMapper itemMapper;
-
     @InjectMocks private ItemService itemService;
 
     private final ItemRequestDto request = new
